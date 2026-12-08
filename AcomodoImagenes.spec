@@ -2,10 +2,10 @@
 
 
 a = Analysis(
-    ['LogicaImagenes.py'],
+    ['main.py'],
     pathex=[],
     binaries=[],
-    datas=[],
+    datas=[('gato.ico', '.')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='LogicaImagenes',
+    name='AcomodoImagenes',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

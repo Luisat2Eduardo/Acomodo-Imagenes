@@ -41,3 +41,16 @@ python main.py
 Pruebas: `pip install pytest` y luego `pytest`.
 
 Ejecutable para Windows: `pip install pyinstaller` y luego `pyinstaller AcomodoImagenes.spec` (queda en `dist/`).
+
+## Linux Mint
+
+```
+sudo apt install git
+git clone https://github.com/Luisat2Eduardo/Acomodo-Imagenes.git
+cd Acomodo-Imagenes
+bash instalar_linux.sh
+```
+
+El script instala las dependencias y crea el acceso **"Acomodo de Imágenes"** en el menú. También aparece en el explorador de archivos: selecciona fotos o una carpeta → clic derecho → **Abrir con** → Acomodo de Imágenes.
+
+Para actualizar: `git pull` dentro de la carpeta (no la muevas después de instalar; si la mueves, vuelve a correr el script).
